@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "New light show",
+        "description": "Pick the lights in their physical order, left to right. Chase and Mirror patterns follow this order.",
+        "data": {
+          "name": "Name",
+          "lights": "Lights"
+        }
+      }
+    },
+    "error": {
+      "no_lights": "Pick at least one light."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "description": "Pick the lights in their physical order, left to right. Saving stops the show.",
+        "data": {
+          "lights": "Lights"
+        }
+      }
+    },
+    "error": {
+      "no_lights": "Pick at least one light."
+    }
+  },
+  "entity": {
+    "select": {
+      "theme": { "name": "Theme" },
+      "pattern": { "name": "Pattern" }
+    },
+    "number": {
+      "seconds": { "name": "Seconds per color" }
+    }
+  }
+}

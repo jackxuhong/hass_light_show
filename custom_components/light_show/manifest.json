@@ -1,0 +1,12 @@
+{
+  "domain": "light_show",
+  "name": "Light Show",
+  "codeowners": ["@jackxuhong"],
+  "config_flow": true,
+  "documentation": "https://github.com/jackxuhong/hass_light_show",
+  "integration_type": "helper",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/jackxuhong/hass_light_show/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
