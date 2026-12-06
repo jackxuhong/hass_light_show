@@ -1,5 +1,8 @@
 {
   "config": {
+    "initiate_flow": {
+      "user": "Add light show"
+    },
     "step": {
       "user": {
         "title": "New light show",
