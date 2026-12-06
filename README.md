@@ -17,7 +17,7 @@ Requires Home Assistant 2025.8 or newer.
 
 ## Set up a show
 
-Settings → Devices & services → Add integration → **Light Show**. Give the show a name and pick its lights **in physical order, left to right** (Chase and Mirror follow this order). Add the integration again for each extra show.
+Settings → Devices & services → Helpers → **Create helper** → **Light Show**. Give the show a name and pick its lights **in physical order, left to right** (Chase and Mirror follow this order). Repeat for each extra show.
 
 Each show gets a device with four entities:
 
