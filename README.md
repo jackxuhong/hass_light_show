@@ -11,7 +11,7 @@ Themed, looping color light shows for Home Assistant, set up from the UI.
 
 Requires Home Assistant 2025.8 or newer.
 
-**HACS:** HACS → ⋮ → Custom repositories → add `https://github.com/jackxuhong/hass_light_show` as an *Integration*, then install **Light Show** and restart Home Assistant.
+**HACS:** open HACS, search for **Light Show**, download it and restart Home Assistant. If it isn't listed yet, use HACS → ⋮ → Custom repositories → add `https://github.com/jackxuhong/hass_light_show` as an *Integration*, then install it.
 
 **Manual:** copy `custom_components/light_show` into `/config/custom_components/` and restart Home Assistant.
 
